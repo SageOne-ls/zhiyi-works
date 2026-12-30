@@ -180,6 +180,47 @@
   ],
   "notes": [
     {
+      "id": "responsive-portfolio",
+      "kind": "note",
+      "date": "2026-12-30",
+      "zh": {
+        "title": "同一组作品，怎样适配宽窄屏？",
+        "category": "响应式设计",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "桌面上，访客可以横向扫过三个案例。手机上，阅读顺序变成先看一个作品的图，再看我负责的部分，然后继续往下。让作品内容共用一份，排版随阅读方式变化。"
+          },
+          {
+            "type": "heading",
+            "text": "先定图片的阅读目标"
+          },
+          {
+            "type": "paragraph",
+            "text": "App Store 截图里，手机界面本身是信息。展示框应该给竖图明确的宽高，用完整适配保留界面，小图还可以点开看原尺寸。这样调整列数时，图片也不会因为自动填满而裁掉重点。"
+          }
+        ]
+      },
+      "en": {
+        "title": "How should the same portfolio work on narrow and wide screens?",
+        "category": "Responsive design",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "A desktop visitor can scan three projects at once. On a phone, it’s easier to look at one project, read what I contributed, and then move on. The content stays shared while the layout follows each reading pattern."
+          },
+          {
+            "type": "heading",
+            "text": "Decide what the image needs to show"
+          },
+          {
+            "type": "paragraph",
+            "text": "The app interface is part of the information in an App Store screenshot. Give portraits a defined frame, fit the whole screenshot inside it, and let visitors open a larger view. Changing the number of columns should leave the important parts of the image visible."
+          }
+        ]
+      }
+    },
+    {
       "id": "note-startup",
       "kind": "note",
       "date": "2026-12-30",
