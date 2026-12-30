@@ -198,6 +198,10 @@
           {
             "type": "paragraph",
             "text": "App Store 截图里，手机界面本身是信息。展示框应该给竖图明确的宽高，用完整适配保留界面，小图还可以点开看原尺寸。这样调整列数时，图片也不会因为自动填满而裁掉重点。"
+          },
+          {
+            "type": "paragraph",
+            "text": "在手机上，一次看完整截图和一项贡献，就能顺着案例往下读。"
           }
         ]
       },
@@ -216,6 +220,10 @@
           {
             "type": "paragraph",
             "text": "The app interface is part of the information in an App Store screenshot. Give portraits a defined frame, fit the whole screenshot inside it, and let visitors open a larger view. Changing the number of columns should leave the important parts of the image visible."
+          },
+          {
+            "type": "paragraph",
+            "text": "On mobile, a full screenshot and one contribution at a time give readers a clear path through the case study."
           }
         ]
       }
