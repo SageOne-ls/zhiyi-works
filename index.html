@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="刘帅（知一）的个人网站。iOS 原生、移动端架构与技术交付。">
+  <link rel="alternate" hreflang="zh-CN" href="https://sageone-ls.github.io/zhiyi-works/">
+  <link rel="alternate" hreflang="en" href="https://sageone-ls.github.io/zhiyi-works/en/">
   <title>刘帅 · 知一｜移动端工程</title>
-  <link rel="stylesheet" href="./style.css">
-  <script src="./site.js" defer></script>
+  <link rel="stylesheet" href="./portfolio.css">
+  <script src="./portfolio.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -18,7 +20,13 @@
         <a href="#about">关于</a>
         <a href="#notes">笔记</a>
       </nav>
-      <a class="header-link" href="https://github.com/SageOne-ls">GitHub <span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <div class="language-switch" aria-label="语言">
+          <span lang="zh-CN" aria-current="page">中文</span>
+          <a data-language-link href="./en/" hreflang="en" lang="en">English</a>
+        </div>
+        <a class="header-link" href="https://github.com/SageOne-ls">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
   <main id="main">
@@ -52,27 +60,33 @@
             <img src="./assets/projects/rayneo-overview.webp" width="300" height="652" alt="" loading="lazy" decoding="async">
             <img src="./assets/projects/rayneo-caption.webp" width="300" height="652" alt="" loading="lazy" decoding="async">
           </button>
-          <p class="project-type">产品案例 · 跨端架构</p>
-          <h3><button class="plain" type="button" data-open="glasses">雷鸟 AI 眼镜配套 App <span aria-hidden="true">↗</span></button></h3>
-          <p>让一次导航会话贯穿手机、眼镜和不同导航服务，切换页面时继续运行。</p>
+          <div class="project-copy">
+            <p class="project-type">产品案例 · 跨端架构</p>
+            <h3><button class="plain" type="button" data-open="glasses">雷鸟 AI 眼镜配套 App <span aria-hidden="true">↗</span></button></h3>
+            <p>让一次导航会话贯穿手机、眼镜和不同导航服务，切换页面时继续运行。</p>
+          </div>
         </article>
         <article class="project">
           <button class="art art-wallet" type="button" data-open="wallet" aria-label="查看 Bitget Wallet 案例">
             <img src="./assets/projects/bitget-overview.webp" width="300" height="652" alt="" loading="lazy" decoding="async">
             <img src="./assets/projects/bitget-account.webp" width="300" height="652" alt="" loading="lazy" decoding="async">
           </button>
-          <p class="project-type">多链钱包 · Flutter / iOS</p>
-          <h3><button class="plain" type="button" data-open="wallet">Bitget Wallet <span aria-hidden="true">↗</span></button></h3>
-          <p>负责 Swap 等移动端功能，改善交易成功率和图片内存占用。</p>
+          <div class="project-copy">
+            <p class="project-type">多链钱包 · Flutter / iOS</p>
+            <h3><button class="plain" type="button" data-open="wallet">Bitget Wallet <span aria-hidden="true">↗</span></button></h3>
+            <p>负责 Swap 等移动端功能，改善交易成功率和图片内存占用。</p>
+          </div>
         </article>
         <article class="project">
           <button class="art art-bmw" type="button" data-open="bmw" aria-label="查看 My BMW 案例">
             <img src="./assets/projects/bmw-vehicle.webp" width="300" height="649" alt="" loading="lazy" decoding="async">
             <img src="./assets/projects/bmw-trip.webp" width="300" height="649" alt="" loading="lazy" decoding="async">
           </button>
-          <p class="project-type">车主应用 · Flutter / 工程交付</p>
-          <h3><button class="plain" type="button" data-open="bmw">My BMW <span aria-hidden="true">↗</span></button></h3>
-          <p>参与早期 Flutter 业务研发，搭建自动化构建链，推进测试与版本交付。</p>
+          <div class="project-copy">
+            <p class="project-type">车主应用 · Flutter / 工程交付</p>
+            <h3><button class="plain" type="button" data-open="bmw">My BMW <span aria-hidden="true">↗</span></button></h3>
+            <p>参与早期 Flutter 业务研发，搭建自动化构建链，推进测试与版本交付。</p>
+          </div>
         </article>
       </div>
     </section>
@@ -113,6 +127,7 @@
   </dialog>
 
   <template id="glasses">
+    <div data-case-text>
     <p class="project-type">产品案例 · 跨端架构</p>
     <h2 id="dialog-title">雷鸟 AI 眼镜配套 App</h2>
     <p>导航时，用户可能切走页面、切换导航来源，眼镜仍要显示当前路线。绕着各个页面补状态，容易把上一次会话带到下一次。</p>
@@ -120,9 +135,15 @@
     <p>设计跨导航来源的统一会话，把手机端作为当前导航状态的来源。页面展示和结束操作各自有明确入口，设备端消费当前会话的状态。</p>
     <h3>验证重点</h3>
     <p>对照切换导航来源、返回页面和断线恢复三种路径，检查设备端是否仍显示当前路线。</p>
+    </div>
     <p><a class="text-link" href="https://apps.apple.com/cn/app/id6757910500">App Store 官方截图 ↗</a></p>
+    <div class="case-images" aria-label="官方截图">
+      <a href="./assets/projects/rayneo-overview.webp" target="_blank" rel="noopener" aria-label="在新标签页打开官方截图 1"><img src="./assets/projects/rayneo-overview.webp" width="300" height="652" alt=""></a>
+      <a href="./assets/projects/rayneo-caption.webp" target="_blank" rel="noopener" aria-label="在新标签页打开官方截图 2"><img src="./assets/projects/rayneo-caption.webp" width="300" height="652" alt=""></a>
+    </div>
   </template>
   <template id="wallet">
+    <div data-case-text>
     <p class="project-type">BitKeep（现 Bitget Wallet） · 2021.05–2024.05</p>
     <h2 id="dialog-title">Bitget Wallet</h2>
     <p>多链钱包的交易流程涉及不同链路、手续费和价格变化。用户需要知道当前处在哪一步，以及交易失败后如何继续。</p>
@@ -130,9 +151,15 @@
     <p>开发 Swap、DeFi、dApp 和 NFT 相关客户端功能，梳理失败、滑点与 Gas 提示，调整状态管理和依赖注入。</p>
     <h3>项目结果</h3>
     <p>推动负责场景的 Swap 成功率由约 50% 提升至 70%，相关本地图片的内存占用从 36 MB 降至 6 MB。</p>
+    </div>
     <p><a class="text-link" href="https://web3.bitget.com/">产品官网 ↗</a> · <a class="text-link" href="https://apps.apple.com/us/app/id1395301115">App Store 官方截图 ↗</a></p>
+    <div class="case-images" aria-label="官方截图">
+      <a href="./assets/projects/bitget-overview.webp" target="_blank" rel="noopener" aria-label="在新标签页打开官方截图 1"><img src="./assets/projects/bitget-overview.webp" width="300" height="652" alt=""></a>
+      <a href="./assets/projects/bitget-account.webp" target="_blank" rel="noopener" aria-label="在新标签页打开官方截图 2"><img src="./assets/projects/bitget-account.webp" width="300" height="652" alt=""></a>
+    </div>
   </template>
   <template id="bmw">
+    <div data-case-text>
     <p class="project-type">宝马驻场开发 · 2020.05–2021.01</p>
     <h2 id="dialog-title">My BMW</h2>
     <p>宝马面向全球市场的车主应用。我参与了 Flutter 生态早期的业务开发与工程交付。</p>
@@ -140,7 +167,12 @@
     <p>用 BLoC 管理业务页面状态，搭建 Jenkins 构建和发布流程，用 Docker 管理可容器化的构建依赖，参与 TestFlight 与 App Store 交付。</p>
     <h3>项目结果</h3>
     <p>负责模块的单测覆盖率达到 90% 以上。Flutter 官网收录了 My BMW 的产品案例。</p>
+    </div>
     <p><a class="text-link" href="https://flutter.dev/showcase/bmw">Flutter 官方案例 ↗</a> · <a class="text-link" href="https://apps.apple.com/us/app/id1519457734">App Store 官方截图 ↗</a></p>
+    <div class="case-images" aria-label="官方截图">
+      <a href="./assets/projects/bmw-vehicle.webp" target="_blank" rel="noopener" aria-label="在新标签页打开官方截图 1"><img src="./assets/projects/bmw-vehicle.webp" width="300" height="649" alt=""></a>
+      <a href="./assets/projects/bmw-trip.webp" target="_blank" rel="noopener" aria-label="在新标签页打开官方截图 2"><img src="./assets/projects/bmw-trip.webp" width="300" height="649" alt=""></a>
+    </div>
   </template>
   <template id="note-startup">
     <p class="project-type">技术笔记 · 移动端性能</p>

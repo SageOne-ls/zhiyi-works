@@ -1,0 +1,249 @@
+{
+  "works": [
+    {
+      "id": "glasses",
+      "kind": "work",
+      "date": "2026-12-30",
+      "zh": {
+        "title": "雷鸟 AI 眼镜配套 App",
+        "category": "产品案例 · 跨端架构",
+        "summary": "让一次导航会话贯穿手机、眼镜和不同导航服务，切换页面时继续运行。",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "导航时，用户可能切走页面、切换导航来源，眼镜仍要显示当前路线。绕着各个页面补状态，容易把上一次会话带到下一次。"
+          },
+          {
+            "type": "heading",
+            "text": "我做的事"
+          },
+          {
+            "type": "paragraph",
+            "text": "设计跨导航来源的统一会话，把手机端作为当前导航状态的来源。页面展示和结束操作各自有明确入口，设备端消费当前会话的状态。"
+          },
+          {
+            "type": "heading",
+            "text": "验证重点"
+          },
+          {
+            "type": "paragraph",
+            "text": "对照切换导航来源、返回页面和断线恢复三种路径，检查设备端是否仍显示当前路线。"
+          }
+        ]
+      },
+      "en": {
+        "title": "RayNeo AI Glasses App",
+        "category": "Product case study · Cross-platform architecture",
+        "summary": "Kept navigation sessions running across the phone, glasses, and navigation providers while users switched screens.",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "The glasses need to show the current route when users leave the navigation screen or switch providers. Keeping state in each screen can carry stale data into the next session."
+          },
+          {
+            "type": "heading",
+            "text": "My contribution"
+          },
+          {
+            "type": "paragraph",
+            "text": "I designed a shared session model across providers. The phone owns the current session, while the glasses read its state. Displaying and ending navigation have separate entry points."
+          },
+          {
+            "type": "heading",
+            "text": "What I tested"
+          },
+          {
+            "type": "paragraph",
+            "text": "I checked whether the glasses kept the right route when switching providers, returning to the screen, and reconnecting."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wallet",
+      "kind": "work",
+      "date": "2026-12-30",
+      "zh": {
+        "title": "Bitget Wallet",
+        "category": "多链钱包 · Flutter / iOS",
+        "summary": "负责 Swap 等移动端功能，改善交易成功率和图片内存占用。",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "多链钱包的交易流程涉及不同链路、手续费和价格变化。用户需要知道当前处在哪一步，以及交易失败后如何继续。"
+          },
+          {
+            "type": "heading",
+            "text": "我负责的部分"
+          },
+          {
+            "type": "paragraph",
+            "text": "开发 Swap、DeFi、dApp 和 NFT 相关客户端功能，梳理失败、滑点与 Gas 提示，调整状态管理和依赖注入。"
+          },
+          {
+            "type": "heading",
+            "text": "项目结果"
+          },
+          {
+            "type": "paragraph",
+            "text": "推动负责场景的 Swap 成功率由约 50% 提升至 70%，相关本地图片的内存占用从 36 MB 降至 6 MB。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Bitget Wallet",
+        "category": "Multichain wallet · Flutter / iOS",
+        "summary": "Worked on mobile Swap features, improving transaction success and lowering image memory usage.",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Swaps span networks with changing fees and prices. Users need to know where they are in the process and how to recover if a transaction fails."
+          },
+          {
+            "type": "heading",
+            "text": "My role"
+          },
+          {
+            "type": "paragraph",
+            "text": "I built client features for Swap, DeFi, dApps, and NFTs, clarified failure, slippage, and gas messages, and revised state management and dependency injection."
+          },
+          {
+            "type": "heading",
+            "text": "Results"
+          },
+          {
+            "type": "paragraph",
+            "text": "In the Swap scenarios I worked on, success rates rose from about 50% to 70%. Memory used by the relevant local images dropped from 36 MB to 6 MB."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bmw",
+      "kind": "work",
+      "date": "2026-12-30",
+      "zh": {
+        "title": "My BMW",
+        "category": "车主应用 · Flutter / 工程交付",
+        "summary": "参与早期 Flutter 业务研发，搭建自动化构建链，推进测试与版本交付。",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "宝马面向全球市场的车主应用。我参与了 Flutter 生态早期的业务开发与工程交付。"
+          },
+          {
+            "type": "heading",
+            "text": "我负责的部分"
+          },
+          {
+            "type": "paragraph",
+            "text": "用 BLoC 管理业务页面状态，搭建 Jenkins 构建和发布流程，用 Docker 管理可容器化的构建依赖，参与 TestFlight 与 App Store 交付。"
+          },
+          {
+            "type": "heading",
+            "text": "项目结果"
+          },
+          {
+            "type": "paragraph",
+            "text": "负责模块的单测覆盖率达到 90% 以上。Flutter 官网收录了 My BMW 的产品案例。"
+          }
+        ]
+      },
+      "en": {
+        "title": "My BMW",
+        "category": "Vehicle companion app · Flutter / Delivery",
+        "summary": "Contributed to early Flutter development and automated builds for testing and releases.",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "My BMW is BMW’s global app for vehicle owners. I contributed to early Flutter features and engineering delivery."
+          },
+          {
+            "type": "heading",
+            "text": "My role"
+          },
+          {
+            "type": "paragraph",
+            "text": "I used BLoC for screen state, set up CI/CD pipelines in Jenkins, managed build dependencies with Docker where appropriate, and contributed to TestFlight and App Store releases."
+          },
+          {
+            "type": "heading",
+            "text": "Results"
+          },
+          {
+            "type": "paragraph",
+            "text": "Unit test coverage exceeded 90% in the modules I owned. The official Flutter showcase features My BMW."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-startup",
+      "kind": "note",
+      "date": "2026-12-30",
+      "zh": {
+        "title": "首帧指标该从哪一刻开始算？",
+        "category": "技术笔记 · 移动端性能",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "先选用户在乎的动作。信息流可从选中下一条开始计，冷启动流程可以从进入 App 开始。起点不同，测到的是两个问题。"
+          },
+          {
+            "type": "paragraph",
+            "text": "拿同一设备、网络和片源的同类场景比较，保留长尾、失败和出画前离开。一个中位数呈现不了用户划走前的那段等待。"
+          }
+        ]
+      },
+      "en": {
+        "title": "When should the time-to-first-frame clock start?",
+        "category": "Engineering notes · Mobile performance",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Start with the action that matters to users. In a feed, measure from selection of the next item. For a cold start, measure from launch. Each answers a different question."
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare like for like on the same device, network, and media. Keep tail latencies, failures, and exits before the first frame in view. The median alone misses the wait that makes users swipe away."
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-review",
+      "kind": "note",
+      "date": "2026-12-30",
+      "zh": {
+        "title": "从真实功能反查 App Store 审核要求",
+        "category": "技术笔记 · App Store 审核",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "先按版本和发行地区梳理用户能做什么，再核对年龄问卷、数据流与隐私说明、账号和付款入口。"
+          },
+          {
+            "type": "paragraph",
+            "text": "让审查员能走完主流程。需要登录或设备时，提供实际可操作的测试路径。把每条审核反馈连回对应版本、功能和条款，下次迭代就有依据。"
+          }
+        ]
+      },
+      "en": {
+        "title": "How to map App Store review requirements to real features",
+        "category": "Engineering notes · App Store review",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "List what users can do in each release and market. Then check age ratings, data flows and privacy disclosures, accounts, and purchase entry points."
+          },
+          {
+            "type": "paragraph",
+            "text": "Make the main flow testable by reviewers, including sign-in or hardware requirements. Tie each piece of feedback to a build, feature, and guideline so future releases can build on it."
+          }
+        ]
+      }
+    }
+  ]
+}
