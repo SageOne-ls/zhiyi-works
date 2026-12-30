@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="刘帅（知一）的个人网站。iOS 原生、移动端架构与技术交付。">
+  <title>刘帅 · 知一｜移动端工程</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="#top" aria-label="知一主页"><span>知一</span><small>ZHIYI WORKS</small></a>
+      <nav aria-label="主导航">
+        <a href="#work">作品</a>
+        <a href="#about">关于</a>
+        <a href="#notes">笔记</a>
+      </nav>
+      <a class="header-link" href="https://github.com/SageOne-ls">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" id="top" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="identity"><span></span> 刘帅 <i></i> Shuai Liu</p>
+        <h1 id="intro">把想清楚的事<br><em>做出来。</em></h1>
+        <p class="intro">iOS 架构师 / 技术负责人。做过智能眼镜、多链钱包和车主应用，关注跨端架构、客户端性能和产品交付。</p>
+        <div class="hero-actions">
+          <a class="button" href="#work">看代表作品 <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#about">了解我 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="./assets/hero.jpg" width="1080" height="1080" alt="阳光下层层展开的琥珀色与墨绿色玻璃、金属和镜头">
+      </figure>
+    </section>
+
+    <div class="wrap disciplines" aria-label="主要方向">
+      <span>iOS 原生</span><span>跨端架构</span><span>性能与交付</span>
+    </div>
+
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">代表作品</h2>
+        <p>真实产品与我的贡献</p>
+      </div>
+      <div class="work-grid">
+        <article class="project">
+          <button class="art art-glasses" type="button" data-open="glasses" aria-label="查看雷鸟 AI 眼镜案例">
+            <span class="signal" aria-hidden="true"><i></i><i></i><i></i><b></b></span>
+          </button>
+          <p class="project-type">产品案例 · 跨端架构</p>
+          <h3><button class="plain" type="button" data-open="glasses">雷鸟 AI 眼镜配套 App <span aria-hidden="true">↗</span></button></h3>
+          <p>让一次导航会话贯穿手机、眼镜和不同导航服务，切换页面时继续运行。</p>
+        </article>
+        <article class="project">
+          <button class="art art-wallet" type="button" data-open="wallet" aria-label="查看 Bitget Wallet 案例">
+            <span class="wallet-graphic" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+          <p class="project-type">多链钱包 · Flutter / iOS</p>
+          <h3><button class="plain" type="button" data-open="wallet">Bitget Wallet <span aria-hidden="true">↗</span></button></h3>
+          <p>负责 Swap 等移动端功能，改善交易成功率和图片内存占用。</p>
+        </article>
+        <article class="project">
+          <button class="art art-bmw" type="button" data-open="bmw" aria-label="查看 My BMW 案例">
+            <span class="road-graphic" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+          <p class="project-type">车主应用 · Flutter / 工程交付</p>
+          <h3><button class="plain" type="button" data-open="bmw">My BMW <span aria-hidden="true">↗</span></button></h3>
+          <p>参与早期 Flutter 业务研发，搭建自动化构建链，推进测试与版本交付。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div><h2 id="about-title">关于我</h2><p class="about-id">刘帅 / 知一</p></div>
+        <div>
+          <p class="about-intro">从 Objective-C 和 Swift 入行，做过原生 SDK、设备连接、播放器与多端应用，也带过移动端团队。</p>
+          <div class="capabilities">
+            <div><h3>iOS 原生</h3><p>用 Instruments 追启动、内存和卡顿，处理视频、设备连接与系统生命周期。</p></div>
+            <div><h3>移动架构</h3><p>用业务边界拆模块，把页面、会话和设备的状态分清，再设计 Flutter 与原生的接口。</p></div>
+            <div><h3>工程交付</h3><p>把技术方案落实到真机验证、自动化测试、TestFlight 与 App Store 提审。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="notes" aria-labelledby="notes-title">
+      <div class="section-head"><h2 id="notes-title">技术笔记</h2><p>从项目里提炼的做法</p></div>
+      <div class="notes">
+        <button type="button" data-open="note-startup"><span>移动端性能</span><strong>首帧指标该从哪一刻开始算？</strong><span aria-hidden="true">↗</span></button>
+        <button type="button" data-open="note-review"><span>上架审核</span><strong>从真实功能反查 App Store 审核要求</strong><span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div><h2>聊聊移动端。</h2><p>架构、客户端性能与产品交付。</p></div>
+        <a class="button" href="https://github.com/SageOne-ls">我的 GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+  </main>
+
+  <dialog id="case-dialog" aria-labelledby="dialog-title">
+    <button class="close" type="button" aria-label="关闭详情">×</button>
+    <div class="dialog-body"></div>
+  </dialog>
+
+  <template id="glasses">
+    <p class="project-type">产品案例 · 跨端架构</p>
+    <h2 id="dialog-title">雷鸟 AI 眼镜配套 App</h2>
+    <p>导航时，用户可能切走页面、切换导航来源，眼镜仍要显示当前路线。绕着各个页面补状态，容易把上一次会话带到下一次。</p>
+    <h3>我做的事</h3>
+    <p>设计跨导航来源的统一会话，把手机端作为当前导航状态的来源。页面展示和结束操作各自有明确入口，设备端消费当前会话的状态。</p>
+    <h3>验证重点</h3>
+    <p>对照切换导航来源、返回页面和断线恢复三种路径，检查设备端是否仍显示当前路线。</p>
+  </template>
+  <template id="wallet">
+    <p class="project-type">BitKeep（现 Bitget Wallet） · 2021.05–2024.05</p>
+    <h2 id="dialog-title">Bitget Wallet</h2>
+    <p>多链钱包的交易流程涉及不同链路、手续费和价格变化。用户需要知道当前处在哪一步，以及交易失败后如何继续。</p>
+    <h3>我负责的部分</h3>
+    <p>开发 Swap、DeFi、dApp 和 NFT 相关客户端功能，梳理失败、滑点与 Gas 提示，调整状态管理和依赖注入。</p>
+    <h3>项目结果</h3>
+    <p>推动负责场景的 Swap 成功率由约 50% 提升至 70%，相关本地图片的内存占用从 36 MB 降至 6 MB。</p>
+    <p><a class="text-link" href="https://web3.bitget.com/">查看公开产品 ↗</a></p>
+  </template>
+  <template id="bmw">
+    <p class="project-type">宝马驻场开发 · 2020.05–2021.01</p>
+    <h2 id="dialog-title">My BMW</h2>
+    <p>宝马面向全球市场的车主应用。我参与了 Flutter 生态早期的业务开发与工程交付。</p>
+    <h3>我负责的部分</h3>
+    <p>用 BLoC 管理业务页面状态，搭建 Jenkins 构建和发布流程，用 Docker 管理可容器化的构建依赖，参与 TestFlight 与 App Store 交付。</p>
+    <h3>项目结果</h3>
+    <p>负责模块的单测覆盖率达到 90% 以上。Flutter 官网收录了 My BMW 的产品案例。</p>
+    <p><a class="text-link" href="https://flutter.dev/showcase/bmw">查看 Flutter 官方案例 ↗</a></p>
+  </template>
+  <template id="note-startup">
+    <p class="project-type">技术笔记 · 移动端性能</p>
+    <h2 id="dialog-title">首帧指标该从哪一刻开始算？</h2>
+    <p>先选用户在乎的动作。信息流可从选中下一条开始计，冷启动流程可以从进入 App 开始。起点不同，测到的是两个问题。</p>
+    <p>拿同一设备、网络和片源的同类场景比较，保留长尾、失败和出画前离开。一个中位数呈现不了用户划走前的那段等待。</p>
+  </template>
+  <template id="note-review">
+    <p class="project-type">技术笔记 · App Store 审核</p>
+    <h2 id="dialog-title">从真实功能反查 App Store 审核要求</h2>
+    <p>先按版本和发行地区梳理用户能做什么，再核对年龄问卷、数据流与隐私说明、账号和付款入口。</p>
+    <p>让审查员能走完主流程。需要登录或设备时，提供实际可操作的测试路径。把每条审核反馈连回对应版本、功能和条款，下次迭代就有依据。</p>
+    <p><a class="text-link" href="https://developer.apple.com/app-store/review/guidelines/">打开 Apple 官方审核指南 ↗</a></p>
+  </template>
+</body>
+</html>
