@@ -71,7 +71,7 @@ async function loadPublishedContent() {
     const heading = document.querySelector(`.plain[data-open="${entry.id}"]`);
     const copy = heading?.closest(".project-copy");
     if (!template || !copy) continue;
-    heading.firstChild.textContent = translation.title + " ";
+    heading.textContent = translation.title;
     copy.querySelector(".project-type").textContent = translation.category;
     copy.lastElementChild.textContent = translation.summary;
     template.content.querySelector("[data-case-text]").replaceChildren(...articleText(translation));
@@ -95,10 +95,8 @@ async function loadPublishedContent() {
     button.type = "button";
     button.dataset.open = template.id;
     button.lang = entry[language] ? document.documentElement.lang : "zh-CN";
-    const arrow = textElement("span", "↗");
-    arrow.setAttribute("aria-hidden", "true");
     const category = entry[language] ? translation.category : translation.category + " · Chinese original";
-    button.append(textElement("span", category), textElement("strong", translation.title), arrow);
+    button.append(textElement("span", category), textElement("strong", translation.title));
     notes.append(button);
     bindDetails(button);
   }

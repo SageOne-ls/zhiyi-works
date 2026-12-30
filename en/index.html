@@ -6,9 +6,10 @@
   <meta name="description" content="Shuai Liu’s portfolio. Native iOS, mobile architecture, and engineering delivery.">
   <link rel="alternate" hreflang="zh-CN" href="https://sageone-ls.github.io/zhiyi-works/">
   <link rel="alternate" hreflang="en" href="https://sageone-ls.github.io/zhiyi-works/en/">
+  <link rel="icon" type="image/png" href="../assets/zhiyi-icon.png">
   <title>Shuai Liu | Mobile Engineering</title>
-  <link rel="stylesheet" href="../portfolio.css">
-  <script src="../portfolio.js" defer></script>
+  <link rel="stylesheet" href="../portfolio.css?v=profile-1">
+  <script src="../portfolio.js?v=profile-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -25,29 +26,33 @@
           <a data-language-link href="../" hreflang="zh-CN" lang="zh-CN">中文</a>
           <span lang="en" aria-current="page">English</span>
         </div>
-        <a class="header-link" href="https://github.com/SageOne-ls">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="header-link" href="https://github.com/SageOne-ls">GitHub</a>
       </div>
     </div>
   </header>
   <main id="main">
     <section class="wrap hero" id="top" aria-labelledby="intro">
       <div class="hero-copy">
-        <p class="identity"><span></span> Shuai Liu</p>
+        <p class="identity">Shuai Liu <span lang="zh-CN">刘帅</span></p>
         <h1 id="intro">Think it through.<br><em>Build it.</em></h1>
-        <p class="intro">I’m an iOS architect and technical lead. I’ve worked on smart glasses, a multichain wallet, and a vehicle companion app, with a focus on architecture, performance, and shipping.</p>
+        <p class="role">iOS architect & mobile technical lead</p>
+        <p class="intro">I started with Objective-C and Swift, then moved into cross-platform architecture and mobile team leadership. I design how devices, screens, and business logic share state, and carry those decisions through device testing and release.</p>
         <div class="hero-actions">
-          <a class="button" href="#work">View my work <span aria-hidden="true">↘</span></a>
-          <a class="text-link" href="#about">About me <span aria-hidden="true">→</span></a>
+          <a class="button" href="#work">View my work</a>
+          <a class="button button-secondary" href="#about">More about me</a>
         </div>
       </div>
-      <figure class="hero-art">
-        <img src="../assets/hero.jpg" width="1080" height="1080" alt="Exploded view of tinted glass and a camera lens in sunlight">
-      </figure>
+      <section class="profile-panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">Experience</h2>
+        <p class="profile-years">13 years</p>
+        <p class="profile-caption">Building native and cross-platform apps</p>
+        <dl class="profile-rows">
+          <div><dt>Now</dt><dd>I work on the RayNeo AI Glasses companion app, focusing on iOS and cross-platform integration.</dd></div>
+          <div><dt>Previously</dt><dd>I contributed to My BMW and Bitget Wallet, working on features, build automation, and performance.</dd></div>
+          <div><dt>Exploring</dt><dd>On-device AI, voice interaction, and how to evaluate AI output in real workflows.</dd></div>
+        </dl>
+      </section>
     </section>
-
-    <div class="wrap disciplines" aria-label="Areas of focus">
-      <span>Native iOS</span><span>Cross-platform architecture</span><span>Performance and delivery</span>
-    </div>
 
     <section class="wrap section" id="work" aria-labelledby="work-title">
       <div class="section-head">
@@ -59,10 +64,10 @@
           <button class="art art-glasses" type="button" data-open="glasses" aria-label="View the RayNeo AI Glasses case study">
             <img src="../assets/projects/rayneo-overview.webp" width="300" height="652" alt="" decoding="async">
             <img src="../assets/projects/rayneo-caption.webp" width="300" height="652" alt="" decoding="async">
-          </button>
+</button>
           <div class="project-copy">
             <p class="project-type">Product case study · Cross-platform architecture</p>
-            <h3><button class="plain" type="button" data-open="glasses">RayNeo AI Glasses App <span aria-hidden="true">↗</span></button></h3>
+            <h3><button class="plain" type="button" data-open="glasses">RayNeo AI Glasses App</button></h3>
             <p>Kept navigation sessions running across the phone, glasses, and navigation providers while users switched screens.</p>
           </div>
         </article>
@@ -70,10 +75,10 @@
           <button class="art art-wallet" type="button" data-open="wallet" aria-label="View the Bitget Wallet case study">
             <img src="../assets/projects/bitget-overview.webp" width="300" height="652" alt="" decoding="async">
             <img src="../assets/projects/bitget-account.webp" width="300" height="652" alt="" decoding="async">
-          </button>
+</button>
           <div class="project-copy">
             <p class="project-type">Multichain wallet · Flutter / iOS</p>
-            <h3><button class="plain" type="button" data-open="wallet">Bitget Wallet <span aria-hidden="true">↗</span></button></h3>
+            <h3><button class="plain" type="button" data-open="wallet">Bitget Wallet</button></h3>
             <p>Worked on mobile Swap features, improving transaction success and lowering image memory usage.</p>
           </div>
         </article>
@@ -81,10 +86,10 @@
           <button class="art art-bmw" type="button" data-open="bmw" aria-label="View the My BMW case study">
             <img src="../assets/projects/bmw-vehicle.webp" width="300" height="649" alt="" decoding="async">
             <img src="../assets/projects/bmw-trip.webp" width="300" height="649" alt="" decoding="async">
-          </button>
+</button>
           <div class="project-copy">
             <p class="project-type">Vehicle companion app · Flutter / Delivery</p>
-            <h3><button class="plain" type="button" data-open="bmw">My BMW <span aria-hidden="true">↗</span></button></h3>
+            <h3><button class="plain" type="button" data-open="bmw">My BMW</button></h3>
             <p>Contributed to early Flutter development and automated builds for testing and releases.</p>
           </div>
         </article>
@@ -95,7 +100,8 @@
       <div class="wrap about-grid">
         <div><h2 id="about-title">About me</h2><p class="about-id">Shuai Liu / Zhiyi</p></div>
         <div>
-          <p class="about-intro">I started out in Objective-C and Swift. Since then I’ve built native SDKs, connected-device features, video players, and cross-platform apps, and led mobile engineering teams.</p>
+          <p class="about-intro">I’ve worked on the internals of mobile apps, from device connections and players to navigation sessions. I’ve also led mobile teams, bringing product, engineering, and testing together to ship releases.</p>
+          <p class="about-personal">Outside work I study singing and built a <a class="text-link" href="https://sageone-ls.github.io/vocal-practice/">vocal practice tool</a> to keep track of it. The notes here are where I write about the problems I encounter, what I tried, and what changed my mind.</p>
           <div class="capabilities">
             <div><h3>Native iOS</h3><p>Use Instruments to investigate startup, memory, and stutter, and work on video playback, connectivity, and system lifecycle.</p></div>
             <div><h3>Mobile architecture</h3><p>Draw module boundaries around product behavior, clarify state ownership, and design interfaces between Flutter and native code.</p></div>
@@ -108,21 +114,21 @@
     <section class="wrap section" id="notes" aria-labelledby="notes-title">
       <div class="section-head"><h2 id="notes-title">Engineering notes</h2><p>Lessons from shipping mobile apps</p></div>
       <div class="notes">
-        <button type="button" data-open="note-startup"><span>Mobile performance</span><strong>When should the time-to-first-frame clock start?</strong><span aria-hidden="true">↗</span></button>
-        <button type="button" data-open="note-review"><span>App review</span><strong>How to map App Store review requirements to real features</strong><span aria-hidden="true">↗</span></button>
+        <button type="button" data-open="note-startup"><span>Mobile performance</span><strong>When should the time-to-first-frame clock start?</strong></button>
+        <button type="button" data-open="note-review"><span>App review</span><strong>How to map App Store review requirements to real features</strong></button>
       </div>
     </section>
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div><h2>Let’s talk mobile.</h2><p>Architecture, client performance, and product delivery.</p></div>
-        <a class="button" href="https://github.com/SageOne-ls">Find me on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button" href="https://github.com/SageOne-ls">Find me on GitHub</a>
       </div>
     </footer>
   </main>
 
   <dialog id="case-dialog" aria-labelledby="dialog-title">
-    <button class="close" type="button" aria-label="Close details">×</button>
+    <button class="close" type="button" aria-label="Close details"></button>
     <div class="dialog-body"></div>
   </dialog>
 
@@ -136,7 +142,7 @@
     <h3>What I tested</h3>
     <p>I checked whether the glasses kept the right route when switching providers, returning to the screen, and reconnecting.</p>
     </div>
-    <p><a class="text-link" href="https://apps.apple.com/cn/app/id6757910500">Official App Store screenshots ↗</a></p>
+    <p><a class="text-link" href="https://apps.apple.com/cn/app/id6757910500">Official App Store screenshots</a></p>
     <div class="case-images" aria-label="Official screenshots">
       <a href="../assets/projects/rayneo-overview.webp" target="_blank" rel="noopener" aria-label="Open the official screenshot in a new tab: 1"><img src="../assets/projects/rayneo-overview.webp" width="300" height="652" alt=""></a>
       <a href="../assets/projects/rayneo-caption.webp" target="_blank" rel="noopener" aria-label="Open the official screenshot in a new tab: 2"><img src="../assets/projects/rayneo-caption.webp" width="300" height="652" alt=""></a>
@@ -152,7 +158,7 @@
     <h3>Results</h3>
     <p>In the Swap scenarios I worked on, success rates rose from about 50% to 70%. Memory used by the relevant local images dropped from 36 MB to 6 MB.</p>
     </div>
-    <p><a class="text-link" href="https://web3.bitget.com/">Product website ↗</a> · <a class="text-link" href="https://apps.apple.com/us/app/id1395301115">Official App Store screenshots ↗</a></p>
+    <p><a class="text-link" href="https://web3.bitget.com/">Product website</a> · <a class="text-link" href="https://apps.apple.com/us/app/id1395301115">Official App Store screenshots</a></p>
     <div class="case-images" aria-label="Official screenshots">
       <a href="../assets/projects/bitget-overview.webp" target="_blank" rel="noopener" aria-label="Open the official screenshot in a new tab: 1"><img src="../assets/projects/bitget-overview.webp" width="300" height="652" alt=""></a>
       <a href="../assets/projects/bitget-account.webp" target="_blank" rel="noopener" aria-label="Open the official screenshot in a new tab: 2"><img src="../assets/projects/bitget-account.webp" width="300" height="652" alt=""></a>
@@ -168,7 +174,7 @@
     <h3>Results</h3>
     <p>Unit test coverage exceeded 90% in the modules I owned. The official Flutter showcase features My BMW.</p>
     </div>
-    <p><a class="text-link" href="https://flutter.dev/showcase/bmw">Flutter showcase ↗</a> · <a class="text-link" href="https://apps.apple.com/us/app/id1519457734">Official App Store screenshots ↗</a></p>
+    <p><a class="text-link" href="https://flutter.dev/showcase/bmw">Flutter showcase</a> · <a class="text-link" href="https://apps.apple.com/us/app/id1519457734">Official App Store screenshots</a></p>
     <div class="case-images" aria-label="Official screenshots">
       <a href="../assets/projects/bmw-vehicle.webp" target="_blank" rel="noopener" aria-label="Open the official screenshot in a new tab: 1"><img src="../assets/projects/bmw-vehicle.webp" width="300" height="649" alt=""></a>
       <a href="../assets/projects/bmw-trip.webp" target="_blank" rel="noopener" aria-label="Open the official screenshot in a new tab: 2"><img src="../assets/projects/bmw-trip.webp" width="300" height="649" alt=""></a>
@@ -185,7 +191,7 @@
     <h2 id="dialog-title">How to map App Store review requirements to real features</h2>
     <p>List what users can do in each release and market. Then check age ratings, data flows and privacy disclosures, accounts, and purchase entry points.</p>
     <p>Make the main flow testable by reviewers, including sign-in or hardware requirements. Tie each piece of feedback to a build, feature, and guideline so future releases can build on it.</p>
-    <p><a class="text-link" href="https://developer.apple.com/app-store/review/guidelines/">Read the Apple App Review Guidelines ↗</a></p>
+    <p><a class="text-link" href="https://developer.apple.com/app-store/review/guidelines/">Read the Apple App Review Guidelines</a></p>
   </template>
 </body>
 </html>
